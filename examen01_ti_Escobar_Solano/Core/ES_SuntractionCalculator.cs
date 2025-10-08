@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace examen01_ti_Escobar_Solano.Core
 {
-    internal class SuntractionCalculator
+    internal class ES_SuntractionCalculator
     {
     }
 }

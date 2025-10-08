@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace examen01_ti_Escobar_Solano.Core
 {
-    internal class ES_ICalculator
+    public interface ES_ICalculator
     {
+        string ES_ICalculator(string numberA_ES, string numberB_ES);
     }
 }
